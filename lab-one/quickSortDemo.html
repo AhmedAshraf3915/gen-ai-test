@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Quick Sort Demo</title>
+	<link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+	<main class="app">
+		<section class="hero">
+			<h1>Quick Sort Demo</h1>
+			<p class="subtitle">
+				Enter numbers separated by commas, spaces, or line breaks, then sort them with the normal or optimized quick
+				sort.
+			</p>
+		</section>
+
+		<section class="content">
+			<div class="grid">
+				<div class="card">
+					<h2>Input</h2>
+					<textarea id="inputArray" placeholder="Example: 8, 3, 7, 1, 9, 2, 5"></textarea>
+					<div class="controls">
+						<button class="primary" id="sortBasicBtn">Sort with quickSort</button>
+						<button class="secondary" id="sortOptimizedBtn">Sort with quickSortOptimized</button>
+						<button class="secondary" id="fillSampleBtn">Load sample data</button>
+						<button class="secondary" id="clearBtn">Clear</button>
+					</div>
+				</div>
+
+				<div class="card">
+					<h2>Debugging</h2>
+					<div class="debug" id="debugOutput">Waiting for input...</div>
+				</div>
+			</div>
+
+			<div class="card">
+				<h2>Sorted Result</h2>
+				<div class="result" id="resultOutput">No result yet.</div>
+				<div class="status-row">
+					<label class="sound-label">
+						<input type="checkbox" id="soundToggle" checked />
+						Enable sound
+					</label>
+					<div class="notes" id="animationHint">The bars below will animate as the sort runs.</div>
+				</div>
+				<div class="visualizer" id="visualizer" aria-label="Animated quick sort visualization"></div>
+			</div>
+
+			<div class="card">
+				<h2>Documentation</h2>
+				<div class="notes">
+					<p><strong>quickSort</strong> uses a middle pivot and recursive partitioning.</p>
+					<p><strong>quickSortOptimized</strong> adds insertion sort for tiny partitions and reduces recursion depth by
+						always processing the larger side in a loop.</p>
+					<p>Both functions return a new sorted array copy so the original input stays unchanged in the UI.</p>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<script src="quickSortAlgorithms.js"></script>
+	<script src="quickSortDemo.js"></script>
+</body>
+
+</html>
